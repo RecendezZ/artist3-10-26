@@ -1,0 +1,22 @@
+
+
+
+
+/* default styling, no changes needed here */
+/* set font family and background gradient */
+body {
+  padding: 0;
+  border: 0;
+  font-family: "Libre Franklin", sans-serif;
+}
+img {
+  width: 100%;
+}
+h3 {
+  font-weight: 400;
+  text-transform: uppercase;
+  margin: 0;
+}
+h2 {
+  margin-top: 0.5rem;
+}
